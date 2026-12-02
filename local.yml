@@ -1,7 +1,7 @@
 ---
 
 - name: Basic system setup
-  hosts: localhost
+  hosts: zealous-eagle
   connection: local
   become: true
 
